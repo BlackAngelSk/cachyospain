@@ -31,7 +31,7 @@ sudo reboot
 
 ---
 
-## disk wanish from mount
+## disk vanish from mount
 
 ### Issue: [disk vanish from mount]
 **Problem:** [title]
